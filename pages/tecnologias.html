@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fichas técnicas de redes locais e industriais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+  <title>Tecnologias | Redes Locais e Industriais</title>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="Voltar ao início"><span class="brand-mark"><img
+            src="../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+            industriais</small></span></a>
+      <nav class="main-nav" aria-label="Navegação principal"><a class="nav-link" href="../index.html">Início</a><a
+          class="nav-link active" href="tecnologias.html">Tecnologias</a><a class="nav-link"
+          href="arquitetura.html">Arquitetura</a><a class="nav-link" href="comparativo.html">Comparativo</a></nav>
+      <a class="header-github" href="https://github.com/EnzoHipolito/site_eletronica" target="_blank" rel="noreferrer"
+        aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </header>
+  <main>
+    <section class="section-shell page-heading">
+      <p class="eyebrow"><i class="fa-solid fa-network-wired"></i> Blocos A e B</p>
+      <h1>Tecnologias de redes</h1>
+      <p>Consulte as tecnologias do relatório e abra cada ficha para ver cabeamento, interface elétrica, acesso ao meio,
+        desempenho e nível da pirâmide da automação.</p>
+    </section>
+    <section id="tecnologias" class="section-shell catalog-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Mapa de tecnologias</p>
+          <h2>Escolha uma rede para estudar</h2>
+        </div>
+      </div>
+      <div class="technology-grid" id="technology-grid">
+        <article class="tech-card" data-block="A">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-network-wired"></i></span><span
+              class="badge">Bloco A</span></div>
+          <h3>Ethernet</h3>
+          <p>Base das redes locais modernas, padronizada pela IEEE 802.3.</p>
+          <div class="tech-meta"><span>UTP/STP</span><span>10 Mb/s a 400 Gb/s</span></div><a class="detail-button"
+            href="tecnologias/ethernet.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="A">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-wifi"></i></span><span class="badge">Bloco
+              A</span></div>
+          <h3>Wi-Fi</h3>
+          <p>Rede local sem fio baseada nos padrões IEEE 802.11 para mobilidade.</p>
+          <div class="tech-meta"><span>RF 2,4/5/6 GHz</span><span>Mobilidade</span></div><a class="detail-button"
+            href="tecnologias/wifi.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="A">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-globe"></i></span><span
+              class="badge">Bloco A</span></div>
+          <h3>Fibra Óptica</h3>
+          <p>Meio imune a EMI que transmite dados como pulsos de luz.</p>
+          <div class="tech-meta"><span>MM / SM</span><span>Alta distância</span></div><a class="detail-button"
+            href="tecnologias/fibra-optica.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-industry"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>PROFINET</h3>
+          <p>Ethernet industrial para automação, diagnóstico e tempo real.</p>
+          <div class="tech-meta"><span>RT / IRT</span><span>100 Mb/s</span></div><a class="detail-button"
+            href="tecnologias/profinet.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-ethernet"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>EtherNet/IP</h3>
+          <p>Protocolo industrial da ODVA baseado no modelo CIP.</p>
+          <div class="tech-meta"><span>CIP</span><span>TCP/UDP</span></div><a class="detail-button"
+            href="tecnologias/ethernet-ip.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-terminal"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>Modbus RTU</h3>
+          <p>Protocolo serial para leitura e escrita de registradores.</p>
+          <div class="tech-meta"><span>RS-485</span><span>1 mestre</span></div><a class="detail-button"
+            href="tecnologias/modbus-rtu.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-share-nodes"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>PROFIBUS DP</h3>
+          <p>Barramento rápido para E/S distribuídas e controladores.</p>
+          <div class="tech-meta"><span>RS-485</span><span>até 12 Mb/s</span></div><a class="detail-button"
+            href="tecnologias/profibus-dp.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-vial"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>PROFIBUS PA</h3>
+          <p>Rede de processo que combina comunicação e alimentação.</p>
+          <div class="tech-meta"><span>31,25 kb/s</span><span>MBP</span></div><a class="detail-button"
+            href="tecnologias/profibus-pa.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-wave-square"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>HART</h3>
+          <p>Comunicação digital sobre instrumentos 4-20 mA.</p>
+          <div class="tech-meta"><span>4-20 mA</span><span>Bell 202 FSK</span></div><a class="detail-button"
+            href="tecnologias/hart.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-tower-broadcast"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>WirelessHART</h3>
+          <p>Rede sem fio mesh para instrumentação de processo.</p>
+          <div class="tech-meta"><span>2,4 GHz</span><span>Mesh</span></div><a class="detail-button"
+            href="tecnologias/wirelesshart.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-diagram-project"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>Foundation Fieldbus H1</h3>
+          <p>Barramento de processo com controle distribuído.</p>
+          <div class="tech-meta"><span>31,25 kb/s</span><span>MBP</span></div><a class="detail-button"
+            href="tecnologias/foundation-fieldbus-h1.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-server"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>Foundation Fieldbus HSE</h3>
+          <p>Ethernet de alta velocidade para integrar segmentos H1.</p>
+          <div class="tech-meta"><span>100 Mb/s</span><span>Ethernet</span></div><a class="detail-button"
+            href="tecnologias/foundation-fieldbus-hse.html">Ver ficha técnica <i
+              class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-bolt"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>AS-i</h3>
+          <p>Interface simples para sensores e atuadores de campo.</p>
+          <div class="tech-meta"><span>4 bits</span><span>Dados + energia</span></div><a class="detail-button"
+            href="tecnologias/as-i.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-plug"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>IO-Link</h3>
+          <p>Comunicação ponto a ponto para sensores inteligentes.</p>
+          <div class="tech-meta"><span>24 V</span><span>Ponto a ponto</span></div><a class="detail-button"
+            href="tecnologias/io-link.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-road"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>DeviceNet</h3>
+          <p>Rede CAN que combina dados e alimentação industrial.</p>
+          <div class="tech-meta"><span>CAN</span><span>125-500 kb/s</span></div><a class="detail-button"
+            href="tecnologias/devicenet.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-arrows-to-circle"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>EtherCAT</h3>
+          <p>Ethernet industrial para ciclos rápidos e movimento.</p>
+          <div class="tech-meta"><span>100 Mb/s</span><span>Tempo real</span></div><a class="detail-button"
+            href="tecnologias/ethercat.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-ethernet"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>Modbus TCP</h3>
+          <p>Modbus sobre Ethernet TCP/IP para integrar dispositivos.</p>
+          <div class="tech-meta"><span>TCP/IP</span><span>Porta 502</span></div><a class="detail-button"
+            href="tecnologias/modbus-tcp.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-code-branch"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>CANopen</h3>
+          <p>Perfil CAN para dispositivos e máquinas distribuídas.</p>
+          <div class="tech-meta"><span>CAN</span><span>PDO / SDO</span></div><a class="detail-button"
+            href="tecnologias/canopen.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-cloud"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>MQTT</h3>
+          <p>Protocolo leve de publicação/assinatura para IIoT.</p>
+          <div class="tech-meta"><span>TCP/IP</span><span>Pub/Sub</span></div><a class="detail-button"
+            href="tecnologias/mqtt.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-sitemap"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>OPC UA</h3>
+          <p>Arquitetura segura para interoperabilidade industrial.</p>
+          <div class="tech-meta"><span>Modelos de dados</span><span>TLS</span></div><a class="detail-button"
+            href="tecnologias/opc-ua.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+        <article class="tech-card" data-block="B">
+          <div class="card-top"><span class="tech-icon"><i class="fa-solid fa-link"></i></span><span
+              class="badge industrial">Bloco B</span></div>
+          <h3>CC-Link</h3>
+          <p>Família de redes para controle e E/S distribuída.</p>
+          <div class="tech-meta"><span>RS-485</span><span>CC-Link IE</span></div><a class="detail-button"
+            href="tecnologias/cc-link.html">Ver ficha técnica <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </section>
+    <section id="detalhes" class="section-shell detail-section" hidden><button class="back-link" id="back-to-catalog"><i
+          class="fa-solid fa-arrow-left"></i> Voltar para tecnologias</button>
+      <div id="detail-content"></div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner"><span><img src="../img/senai.png" alt="SENAI"> Redes Locais e
+        Industriais</span><span>Material de estudo técnico · 2026</span><a href="../index.html">Início <i
+          class="fa-solid fa-house"></i></a></div>
+  </footer>
+</body>
+
+</html>

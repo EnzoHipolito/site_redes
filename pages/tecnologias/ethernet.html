@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Ethernet | Redes Locais e Industriais</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner"><a class="brand" href="../../index.html"><span class="brand-mark"><img
+                        src="../../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+                        industriais</small></span></a>
+            <nav class="main-nav"><a class="nav-link" href="../../index.html">Início</a><a class="nav-link active"
+                    href="../tecnologias.html">Tecnologias</a><a class="nav-link"
+                    href="../arquitetura.html">Arquitetura</a><a class="nav-link"
+                    href="../comparativo.html">Comparativo</a></nav><a class="header-github"
+                href="https://github.com/EnzoHipolito/site_eletronica" target="_blank" rel="noreferrer"
+                aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </header>
+    <main>
+        <section class="section-shell detail-section"><a class="back-link" href="../tecnologias.html"><i
+                    class="fa-solid fa-arrow-left"></i> Voltar para tecnologias</a>
+            <div class="detail-header">
+                <div>
+                    <p class="eyebrow">Bloco A · Redes corporativas</p>
+                    <h1>Ethernet</h1>
+                    <p>Base das redes locais modernas, padronizada pela IEEE 802.3.</p>
+                </div>
+                <div class="detail-mark"><i class="fa-solid fa-network-wired"></i></div>
+            </div>
+            <div class="detail-grid">
+                <article class="detail-block">
+                    <h3>Estrutura física e cabeamento</h3>
+                    <dl>
+                        <div>
+                            <dt>Meio de transmissão</dt>
+                            <dd>Par trançado UTP/STP Cat 5e ou superior, fibra multimodo/monomodo e conectores RJ45, LC
+                                ou SC.</dd>
+                        </div>
+                        <div>
+                            <dt>Topologia</dt>
+                            <dd>Estrela com switches; também pode formar árvore e anel com recursos de redundância.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Interface elétrica e sinais</h3>
+                    <dl>
+                        <div>
+                            <dt>Sinalização</dt>
+                            <dd>Sinalização diferencial 100BASE-TX/1000BASE-T, com codificações elétricas específicas
+                                por velocidade.</dd>
+                        </div>
+                        <div>
+                            <dt>Alimentação</dt>
+                            <dd>Normalmente exige alimentação separada; PoE pode transportar dados e energia no mesmo
+                                cabo.</dd>
+                        </div>
+                        <div>
+                            <dt>Proteção</dt>
+                            <dd>Blindagem STP, aterramento correto, separação de cabos de potência e fibra quando a EMI
+                                é crítica.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Enlace e acesso ao meio</h3>
+                    <dl>
+                        <div>
+                            <dt>Acesso</dt>
+                            <dd>Comutação full-duplex elimina colisões; em meios compartilhados históricos, CSMA/CD
+                                gerenciava o acesso.</dd>
+                        </div>
+                        <div>
+                            <dt>Quadro</dt>
+                            <dd>Preâmbulo, endereços MAC de destino/origem, EtherType ou tamanho, payload, preenchimento
+                                e FCS/CRC.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Parâmetros e desempenho</h3>
+                    <dl>
+                        <div>
+                            <dt>Taxa e distância</dt>
+                            <dd>10 Mb/s, 100 Mb/s, 1/2.5/5/10 Gb/s e taxas superiores em fibra; cobre típico até 100 m
+                                por enlace.</dd>
+                        </div>
+                        <div>
+                            <dt>Determinismo</dt>
+                            <dd>Não determinístico em redes comuns; switches, QoS e variantes TSN podem reduzir latência
+                                e jitter.</dd>
+                        </div>
+                        <div>
+                            <dt>Pirâmide</dt>
+                            <dd>Supervisão, controle e integração de sistemas corporativos; também serve de base para
+                                Ethernet industrial.</dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+            <figure class="technology-image-card"><img src="../../img/ethernet.jpg"
+                    alt="Imagem representativa de ethernet" loading="lazy">
+                <figcaption><strong>Representação da tecnologia</strong>Imagem ilustrativa relacionada a ethernet.
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner"><span><img src="../../img/senai.png" alt="SENAI"> Redes Locais e
+                Industriais</span><span>Material de estudo técnico · 2026</span><a
+                href="../tecnologias.html">Tecnologias</a></div>
+    </footer>
+</body>
+
+</html>

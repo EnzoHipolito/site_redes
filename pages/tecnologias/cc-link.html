@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>CC-Link | Redes Locais e Industriais</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner"><a class="brand" href="../../index.html"><span class="brand-mark"><img
+                        src="../../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+                        industriais</small></span></a>
+            <nav class="main-nav"><a class="nav-link" href="../../index.html">Início</a><a class="nav-link active"
+                    href="../tecnologias.html">Tecnologias</a><a class="nav-link"
+                    href="../arquitetura.html">Arquitetura</a><a class="nav-link"
+                    href="../comparativo.html">Comparativo</a></nav><a class="header-github"
+                href="https://github.com/EnzoHipolito/site_eletronica" target="_blank" rel="noreferrer"
+                aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </header>
+    <main>
+        <section class="section-shell detail-section"><a class="back-link" href="../tecnologias.html"><i
+                    class="fa-solid fa-arrow-left"></i> Voltar para tecnologias</a>
+            <div class="detail-header">
+                <div>
+                    <p class="eyebrow">Bloco B · Redes industriais</p>
+                    <h1>CC-Link</h1>
+                    <p>Família de redes industriais para controle, E/S distribuída e comunicação Ethernet.</p>
+                </div>
+                <div class="detail-mark"><i class="fa-solid fa-link"></i></div>
+            </div>
+            <div class="detail-grid">
+                <article class="detail-block">
+                    <h3>Estrutura física e cabeamento</h3>
+                    <dl>
+                        <div>
+                            <dt>Meio de transmissão</dt>
+                            <dd>CC-Link clássico usa cabo dedicado blindado e terminais; CC-Link IE usa Ethernet
+                                industrial.</dd>
+                        </div>
+                        <div>
+                            <dt>Topologia</dt>
+                            <dd>Barramento no CC-Link clássico; estrela, linha e anel nas variantes Ethernet.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Interface elétrica e sinais</h3>
+                    <dl>
+                        <div>
+                            <dt>Sinalização</dt>
+                            <dd>RS-485 diferencial no clássico; Ethernet de 1 Gb/s nas famílias CC-Link IE.</dd>
+                        </div>
+                        <div>
+                            <dt>Alimentação</dt>
+                            <dd>Separada no clássico; algumas soluções distribuem alimentação em cabeamento
+                                complementar.</dd>
+                        </div>
+                        <div>
+                            <dt>Proteção</dt>
+                            <dd>Blindagem, terminadores, aterramento e distância de cabos de potência.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Enlace e acesso ao meio</h3>
+                    <dl>
+                        <div>
+                            <dt>Acesso</dt>
+                            <dd>Varredura cíclica por estação mestre; variantes IE usam controle de tráfego Ethernet.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Quadro</dt>
+                            <dd>Quadros com estação, comando, dados, verificação e informações cíclicas/acíclicas.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Parâmetros e desempenho</h3>
+                    <dl>
+                        <div>
+                            <dt>Taxa e distância</dt>
+                            <dd>156 kb/s a 10 Mb/s no clássico; até 1 Gb/s no CC-Link IE.</dd>
+                        </div>
+                        <div>
+                            <dt>Determinismo</dt>
+                            <dd>Cíclico e previsível no clássico; IE oferece tempo real com sincronização.</dd>
+                        </div>
+                        <div>
+                            <dt>Pirâmide</dt>
+                            <dd>Campo, controle e integração de linhas de produção.</dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+            <figure class="technology-image-card"><img src="../../img/CC-Link.jpg"
+                    alt="Imagem representativa de cc-link" loading="lazy">
+                <figcaption><strong>Representação da tecnologia</strong>Imagem ilustrativa relacionada a cc-link.
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner"><span><img src="../../img/senai.png" alt="SENAI"> Redes Locais e
+                Industriais</span><span>Material de estudo técnico · 2026</span><a
+                href="../tecnologias.html">Tecnologias</a></div>
+    </footer>
+</body>
+
+</html>

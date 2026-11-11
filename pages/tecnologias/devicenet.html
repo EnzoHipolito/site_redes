@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>DeviceNet | Redes Locais e Industriais</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner"><a class="brand" href="../../index.html"><span class="brand-mark"><img
+                        src="../../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+                        industriais</small></span></a>
+            <nav class="main-nav"><a class="nav-link" href="../../index.html">Início</a><a class="nav-link active"
+                    href="../tecnologias.html">Tecnologias</a><a class="nav-link"
+                    href="../arquitetura.html">Arquitetura</a><a class="nav-link"
+                    href="../comparativo.html">Comparativo</a></nav><a class="header-github"
+                href="https://github.com/EnzoHipolito/site_eletronica" target="_blank" rel="noreferrer"
+                aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </header>
+    <main>
+        <section class="section-shell detail-section"><a class="back-link" href="../tecnologias.html"><i
+                    class="fa-solid fa-arrow-left"></i> Voltar para tecnologias</a>
+            <div class="detail-header">
+                <div>
+                    <p class="eyebrow">Bloco B · Redes industriais</p>
+                    <h1>DeviceNet</h1>
+                    <p>Rede baseada em CAN que combina dados e alimentação para dispositivos industriais.</p>
+                </div>
+                <div class="detail-mark"><i class="fa-solid fa-road"></i></div>
+            </div>
+            <div class="detail-grid">
+                <article class="detail-block">
+                    <h3>Estrutura física e cabeamento</h3>
+                    <dl>
+                        <div>
+                            <dt>Meio de transmissão</dt>
+                            <dd>Cabo trunk/drop de dois pares, conectores abertos ou mini/micro e terminadores de 120
+                                ohms.</dd>
+                        </div>
+                        <div>
+                            <dt>Topologia</dt>
+                            <dd>Barramento trunk com derivações drop curtas.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Interface elétrica e sinais</h3>
+                    <dl>
+                        <div>
+                            <dt>Sinalização</dt>
+                            <dd>CAN diferencial em CAN_H/CAN_L; alimentação 24 VDC no mesmo cabo multipar.</dd>
+                        </div>
+                        <div>
+                            <dt>Alimentação</dt>
+                            <dd>Sim: pares separados no cabo transportam dados e alimentação.</dd>
+                        </div>
+                        <div>
+                            <dt>Proteção</dt>
+                            <dd>Par trançado blindado, aterramento do shield, terminadores e controle de queda de
+                                tensão.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Enlace e acesso ao meio</h3>
+                    <dl>
+                        <div>
+                            <dt>Acesso</dt>
+                            <dd>Arbitragem bit a bit não destrutiva do CAN, baseada na prioridade do identificador.</dd>
+                        </div>
+                        <div>
+                            <dt>Quadro</dt>
+                            <dd>SOF, identificador, controle, até 8 bytes de dados, CRC, ACK, EOF e bits de arbitragem.
+                            </dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Parâmetros e desempenho</h3>
+                    <dl>
+                        <div>
+                            <dt>Taxa e distância</dt>
+                            <dd>125, 250 ou 500 kb/s; aproximadamente 500 m a 125 kb/s e 100 m a 500 kb/s.</dd>
+                        </div>
+                        <div>
+                            <dt>Determinismo</dt>
+                            <dd>Alta previsibilidade por prioridade CAN, embora mensagens de baixa prioridade possam
+                                esperar.</dd>
+                        </div>
+                        <div>
+                            <dt>Pirâmide</dt>
+                            <dd>Campo, sensores, atuadores, válvulas e módulos de E/S.</dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+            <figure class="technology-image-card"><img src="../../img/devicenet.png"
+                    alt="Imagem representativa de devicenet" loading="lazy">
+                <figcaption><strong>Representação da tecnologia</strong>Imagem ilustrativa relacionada a devicenet.
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner"><span><img src="../../img/senai.png" alt="SENAI"> Redes Locais e
+                Industriais</span><span>Material de estudo técnico · 2026</span><a
+                href="../tecnologias.html">Tecnologias</a></div>
+    </footer>
+</body>
+
+</html>

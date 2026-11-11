@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>IO-Link | Redes Locais e Industriais</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner"><a class="brand" href="../../index.html"><span class="brand-mark"><img
+                        src="../../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+                        industriais</small></span></a>
+            <nav class="main-nav"><a class="nav-link" href="../../index.html">Início</a><a class="nav-link active"
+                    href="../tecnologias.html">Tecnologias</a><a class="nav-link"
+                    href="../arquitetura.html">Arquitetura</a><a class="nav-link"
+                    href="../comparativo.html">Comparativo</a></nav><a class="header-github"
+                href="https://github.com/EnzoHipolito/site_eletronica" target="_blank" rel="noreferrer"
+                aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </header>
+    <main>
+        <section class="section-shell detail-section"><a class="back-link" href="../tecnologias.html"><i
+                    class="fa-solid fa-arrow-left"></i> Voltar para tecnologias</a>
+            <div class="detail-header">
+                <div>
+                    <p class="eyebrow">Bloco B · Redes industriais</p>
+                    <h1>IO-Link</h1>
+                    <p>Comunicação ponto a ponto para parametrizar e diagnosticar sensores inteligentes.</p>
+                </div>
+                <div class="detail-mark"><i class="fa-solid fa-plug"></i></div>
+            </div>
+            <div class="detail-grid">
+                <article class="detail-block">
+                    <h3>Estrutura física e cabeamento</h3>
+                    <dl>
+                        <div>
+                            <dt>Meio de transmissão</dt>
+                            <dd>Cabo não blindado de três ou cinco fios, conectores M12 A-coded e mestres IO-Link.</dd>
+                        </div>
+                        <div>
+                            <dt>Topologia</dt>
+                            <dd>Ponto a ponto entre porta do mestre e cada dispositivo; o mestre conecta-se à rede
+                                superior.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Interface elétrica e sinais</h3>
+                    <dl>
+                        <div>
+                            <dt>Sinalização</dt>
+                            <dd>Sinal serial 24 V em COM1 4,8, COM2 38,4 e COM3 230,4 kb/s.</dd>
+                        </div>
+                        <div>
+                            <dt>Alimentação</dt>
+                            <dd>Sim: o mesmo cabo fornece alimentação e comunicação ao dispositivo.</dd>
+                        </div>
+                        <div>
+                            <dt>Proteção</dt>
+                            <dd>Cabos curtos, conectores adequados, aterramento e instalação conforme 24 V industrial.
+                            </dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Enlace e acesso ao meio</h3>
+                    <dl>
+                        <div>
+                            <dt>Acesso</dt>
+                            <dd>Mestre controla a comunicação com cada dispositivo; não há colisões no enlace ponto a
+                                ponto.</dd>
+                        </div>
+                        <div>
+                            <dt>Mensagem</dt>
+                            <dd>Mensagens cíclicas de processo e páginas acíclicas de parâmetros, identificação e
+                                diagnóstico.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Parâmetros e desempenho</h3>
+                    <dl>
+                        <div>
+                            <dt>Taxa e distância</dt>
+                            <dd>Até 230,4 kb/s; 20 m entre mestre e dispositivo no enlace básico.</dd>
+                        </div>
+                        <div>
+                            <dt>Determinismo</dt>
+                            <dd>Cíclico e previsível para sinais e diagnóstico, embora não seja rede de movimento.</dd>
+                        </div>
+                        <div>
+                            <dt>Pirâmide</dt>
+                            <dd>Sensores e atuadores inteligentes no chão de fábrica.</dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+            <figure class="technology-image-card"><img src="../../img/io-link.jpg"
+                    alt="Imagem representativa de io-link" loading="lazy">
+                <figcaption><strong>Representação da tecnologia</strong>Imagem ilustrativa relacionada a io-link.
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner"><span><img src="../../img/senai.png" alt="SENAI"> Redes Locais e
+                Industriais</span><span>Material de estudo técnico · 2026</span><a
+                href="../tecnologias.html">Tecnologias</a></div>
+    </footer>
+</body>
+
+</html>

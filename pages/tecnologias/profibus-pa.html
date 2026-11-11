@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>PROFIBUS PA | Redes Locais e Industriais</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner"><a class="brand" href="../../index.html"><span class="brand-mark"><img
+                        src="../../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+                        industriais</small></span></a>
+            <nav class="main-nav"><a class="nav-link" href="../../index.html">Início</a><a class="nav-link active"
+                    href="../tecnologias.html">Tecnologias</a><a class="nav-link"
+                    href="../arquitetura.html">Arquitetura</a><a class="nav-link"
+                    href="../comparativo.html">Comparativo</a></nav><a class="header-github"
+                href="https://github.com/EnzoHipolito/site_eletronica" target="_blank" rel="noreferrer"
+                aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </header>
+    <main>
+        <section class="section-shell detail-section"><a class="back-link" href="../tecnologias.html"><i
+                    class="fa-solid fa-arrow-left"></i> Voltar para tecnologias</a>
+            <div class="detail-header">
+                <div>
+                    <p class="eyebrow">Bloco B · Redes industriais</p>
+                    <h1>PROFIBUS PA</h1>
+                    <p>Versão de processo que combina comunicação e alimentação no mesmo par.</p>
+                </div>
+                <div class="detail-mark"><i class="fa-solid fa-vial"></i></div>
+            </div>
+            <div class="detail-grid">
+                <article class="detail-block">
+                    <h3>Estrutura física e cabeamento</h3>
+                    <dl>
+                        <div>
+                            <dt>Meio de transmissão</dt>
+                            <dd>Par trançado dedicado com tecnologia MBP, terminadores e conectores de processo.</dd>
+                        </div>
+                        <div>
+                            <dt>Topologia</dt>
+                            <dd>Barramento, árvore ou combinação com acopladores DP/PA.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Interface elétrica e sinais</h3>
+                    <dl>
+                        <div>
+                            <dt>Sinalização</dt>
+                            <dd>Manchester Bus Powered, sinal diferencial sobre alimentação DC no mesmo par.</dd>
+                        </div>
+                        <div>
+                            <dt>Alimentação</dt>
+                            <dd>Sim: dados e energia compartilham o cabo, com barreiras e fontes para áreas
+                                classificadas.</dd>
+                        </div>
+                        <div>
+                            <dt>Proteção</dt>
+                            <dd>Blindagem, aterramento, terminadores e conceitos FISCO/segurança intrínseca.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Enlace e acesso ao meio</h3>
+                    <dl>
+                        <div>
+                            <dt>Acesso</dt>
+                            <dd>Mestre-escravo, com dados cíclicos de processo e mensagens acíclicas de parametrização.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Quadro</dt>
+                            <dd>Formato PROFIBUS com endereço, controle, dados, verificação de redundância e
+                                delimitadores.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Parâmetros e desempenho</h3>
+                    <dl>
+                        <div>
+                            <dt>Taxa e distância</dt>
+                            <dd>31,25 kb/s; segmento típico de até 1.900 m, conforme consumo e barreiras.</dd>
+                        </div>
+                        <div>
+                            <dt>Determinismo</dt>
+                            <dd>Determinístico para variáveis cíclicas, priorizando atualização confiável de processo.
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Pirâmide</dt>
+                            <dd>Sensores e atuadores de processo em campo, incluindo áreas classificadas.</dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+            <figure class="technology-image-card"><img src="../../img/profbus-pa.jpg"
+                    alt="Imagem representativa de profibus-pa" loading="lazy">
+                <figcaption><strong>Representação da tecnologia</strong>Imagem ilustrativa relacionada a profibus-pa.
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner"><span><img src="../../img/senai.png" alt="SENAI"> Redes Locais e
+                Industriais</span><span>Material de estudo técnico · 2026</span><a
+                href="../tecnologias.html">Tecnologias</a></div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Foundation Fieldbus H1 | Redes Locais e Industriais</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner"><a class="brand" href="../../index.html"><span class="brand-mark"><img
+                        src="../../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+                        industriais</small></span></a>
+            <nav class="main-nav"><a class="nav-link" href="../../index.html">Início</a><a class="nav-link active"
+                    href="../tecnologias.html">Tecnologias</a><a class="nav-link"
+                    href="../arquitetura.html">Arquitetura</a><a class="nav-link"
+                    href="../comparativo.html">Comparativo</a></nav><a class="header-github"
+                href="https://github.com/EnzoHipolito/site_eletronica" target="_blank" rel="noreferrer"
+                aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </header>
+    <main>
+        <section class="section-shell detail-section"><a class="back-link" href="../tecnologias.html"><i
+                    class="fa-solid fa-arrow-left"></i> Voltar para tecnologias</a>
+            <div class="detail-header">
+                <div>
+                    <p class="eyebrow">Bloco B · Redes industriais</p>
+                    <h1>Foundation Fieldbus H1</h1>
+                    <p>Barramento de processo com alimentação, controle distribuído e blocos funcionais.</p>
+                </div>
+                <div class="detail-mark"><i class="fa-solid fa-diagram-project"></i></div>
+            </div>
+            <div class="detail-grid">
+                <article class="detail-block">
+                    <h3>Estrutura física e cabeamento</h3>
+                    <dl>
+                        <div>
+                            <dt>Meio de transmissão</dt>
+                            <dd>Par trançado blindado MBP, terminadores, fontes e barreiras de segmento.</dd>
+                        </div>
+                        <div>
+                            <dt>Topologia</dt>
+                            <dd>Barramento, árvore e spur com caixas de junção e condicionadores.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Interface elétrica e sinais</h3>
+                    <dl>
+                        <div>
+                            <dt>Sinalização</dt>
+                            <dd>Manchester codificado sobre sinal AC de comunicação e alimentação DC compartilhada.</dd>
+                        </div>
+                        <div>
+                            <dt>Alimentação</dt>
+                            <dd>Sim, dados e energia no mesmo par; versões FISCO usam barreiras para segurança
+                                intrínseca.</dd>
+                        </div>
+                        <div>
+                            <dt>Proteção</dt>
+                            <dd>Shield, aterramento, terminadores, condicionamento e isolamento galvânico quando
+                                necessário.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Enlace e acesso ao meio</h3>
+                    <dl>
+                        <div>
+                            <dt>Acesso</dt>
+                            <dd>Link Active Scheduler agenda tráfego cíclico; tokens permitem mensagens acíclicas.</dd>
+                        </div>
+                        <div>
+                            <dt>Quadro</dt>
+                            <dd>Enlace com preâmbulo, delimitadores, endereço, controle, dados e verificação de erro.
+                            </dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="detail-block">
+                    <h3>Parâmetros e desempenho</h3>
+                    <dl>
+                        <div>
+                            <dt>Taxa e distância</dt>
+                            <dd>31,25 kb/s; aproximadamente 1.900 m por segmento.</dd>
+                        </div>
+                        <div>
+                            <dt>Determinismo</dt>
+                            <dd>Determinístico para controle distribuído e comunicação cíclica de processo.</dd>
+                        </div>
+                        <div>
+                            <dt>Pirâmide</dt>
+                            <dd>Campo e controle de processos, com funções distribuídas nos instrumentos.</dd>
+                        </div>
+                    </dl>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner"><span><img src="../../img/senai.png" alt="SENAI"> Redes Locais e
+                Industriais</span><span>Material de estudo técnico · 2026</span><a
+                href="../tecnologias.html">Tecnologias</a></div>
+    </footer>
+</body>
+
+</html>

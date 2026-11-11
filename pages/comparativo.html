@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comparativo entre redes corporativas e industriais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+  <title>Comparativo | Redes Locais e Industriais</title>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner"><a class="brand" href="../index.html" aria-label="Voltar ao início"><span
+          class="brand-mark"><img src="../img/senai.png" alt="SENAI"></span><span><strong>Redes</strong><small>locais &
+            industriais</small></span></a>
+      <nav class="main-nav" aria-label="Navegação principal"><a class="nav-link" href="../index.html">Início</a><a
+          class="nav-link" href="tecnologias.html">Tecnologias</a><a class="nav-link"
+          href="arquitetura.html">Arquitetura</a><a class="nav-link active" href="comparativo.html">Comparativo</a>
+      </nav><a class="header-github" href="https://github.com/EnzoHipolito/site_eletronica" target="_blank"
+        rel="noreferrer" aria-label="Abrir repositório de referência"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </header>
+  <main>
+    <section class="section-shell page-heading">
+      <p class="eyebrow"><i class="fa-solid fa-table-list"></i> Visão rápida</p>
+      <h1>Corporativa ou industrial?</h1>
+      <p>A escolha da tecnologia depende do ambiente, da quantidade de dados, do tempo de resposta e do nível da
+        pirâmide da automação.</p>
+    </section>
+    <section class="section-shell comparison-section">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Critério</th>
+              <th>Redes corporativas</th>
+              <th>Redes industriais</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Prioridade</th>
+              <td>Disponibilidade, volume de dados e mobilidade</td>
+              <td>Confiabilidade, ciclo de controle e diagnóstico</td>
+            </tr>
+            <tr>
+              <th>Meios comuns</th>
+              <td>UTP/STP, fibra óptica e rádio</td>
+              <td>Par blindado, Ethernet industrial, barramento e fibra</td>
+            </tr>
+            <tr>
+              <th>Acesso</th>
+              <td>Comutação Ethernet e Wi-Fi com contenção</td>
+              <td>Mestre-escravo, passagem de token, TDMA ou sincronização</td>
+            </tr>
+            <tr>
+              <th>Tempo real</th>
+              <td>Geralmente não determinístico</td>
+              <td>De cíclico determinístico a assíncrono, conforme o protocolo</td>
+            </tr>
+            <tr>
+              <th>Camada típica</th>
+              <td>Supervisão, serviços e integração</td>
+              <td>Campo, controle, supervisão e IIoT</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="section-shell decision-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Critérios de decisão</p>
+          <h2>O que observar antes de escolher</h2>
+        </div>
+      </div>
+      <div class="decision-grid">
+        <article><i class="fa-solid fa-ruler-horizontal"></i>
+          <h3>Distância e ambiente</h3>
+          <p>Longos enlaces, ruído eletromagnético, umidade e áreas classificadas influenciam o cabo, a blindagem e a
+            necessidade de fibra.</p>
+        </article>
+        <article><i class="fa-solid fa-stopwatch"></i>
+          <h3>Tempo de resposta</h3>
+          <p>Controle de movimento exige baixa latência e determinismo. Telemetria e nuvem priorizam flexibilidade e
+            alcance.</p>
+        </article>
+        <article><i class="fa-solid fa-shield-halved"></i>
+          <h3>Disponibilidade</h3>
+          <p>Anéis, redundância, diagnóstico e caminhos alternativos aumentam a continuidade do processo industrial.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner"><span><img src="../img/senai.png" alt="SENAI"> Redes Locais e
+        Industriais</span><span>Material de estudo técnico · 2026</span><a href="../index.html">Início <i
+          class="fa-solid fa-house"></i></a></div>
+  </footer>
+</body>
+
+</html>
